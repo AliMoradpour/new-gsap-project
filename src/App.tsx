@@ -1,9 +1,15 @@
-type Props = {}
+import NavBare from "./components/NavBar";
+import HeroSection from "./sections/HeroSection";
+
+type Props = {};
 
 function App({}: Props) {
   return (
-    <div>App</div>
-  )
+    <main>
+      <NavBare />
+      <HeroSection />
+    </main>
+  );
 }
 
-export default App
+export default App;
